@@ -44,7 +44,7 @@ To run this project locally:
 
 1. Clone the repository:
    
-   `git clone https://github.com/DEBLEENAGHOSH/Firewall_UI.git`
+   `git clone https://github.com/MeMegha07/Firewall_UI.git`
 
 2. Navigate to the project folder:
    
